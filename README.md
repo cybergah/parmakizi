@@ -124,7 +124,7 @@ New site rules, bug reports and fixes are welcome. See
 [CONTRIBUTING.md](https://github.com/cybergah/parmakizi/blob/main/CONTRIBUTING.md). To report a security issue, please follow
 the [security policy](https://github.com/cybergah/.github/blob/main/SECURITY.md).
 
-Questions or ideas? Talk to us in **[DevHarbor](https://t.me/devharborhq)**, a developer community on Telegram.
+Questions or ideas? Talk to us in **[Cybergah Lab](https://t.me/cybergahlab)** on Telegram (OSINT, security and local AI; mostly Turkish, English welcome).
 
 ## License
 
