@@ -25,6 +25,8 @@ DISCLAIMER = (
     "self-audits and authorized investigations only."
 )
 
+LAB_NOTE = "Questions, wrong results or a site to add? Talk to us in Cybergah Lab: https://t.me/cybergahlab"
+
 
 class Style:
     def __init__(self, enabled: bool):
@@ -195,6 +197,9 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         if show:
             print(st.dim(f"  {found} found · {len(results)} checked\n"))
         all_results.extend(sorted(results, key=lambda r: r.site.lower()))
+
+    if show and not args.quiet and sys.stdout.isatty():
+        print(st.dim(LAB_NOTE) + "\n")
 
     _write_outputs(all_results, args.json, args.csv)
     return 0

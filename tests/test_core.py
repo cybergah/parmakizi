@@ -243,6 +243,24 @@ class CliTests(unittest.TestCase):
             with open(cs, encoding="utf-8") as f:
                 self.assertTrue(f.readline().startswith("username,site,status"))
 
+    def test_lab_note_only_in_interactive_terminal(self):
+        class Tty(io.StringIO):
+            def isatty(self):
+                return True
+
+        data = {"sites": [{"name": "Local", "url": "https://127.0.0.1:9/{u}", "claimed": "x", "tags": ["test"]}]}
+        with tempfile.TemporaryDirectory() as d:
+            sites = os.path.join(d, "sites.json")
+            with open(sites, "w", encoding="utf-8") as f:
+                json.dump(data, f)
+            base = ["alice", "--sites-file", sites, "--timeout", "2"]
+            for extra, tty, shown in [([], True, True), (["-q"], True, False), ([], False, False)]:
+                with self.subTest(extra=extra, tty=tty):
+                    out = Tty() if tty else io.StringIO()
+                    with contextlib.redirect_stdout(out), contextlib.redirect_stderr(io.StringIO()):
+                        self.assertEqual(main(base + extra), 0)
+                    self.assertEqual("t.me/cybergahlab" in out.getvalue(), shown)
+
 
 if __name__ == "__main__":
     unittest.main()
