@@ -10,6 +10,7 @@ A fast, privacy-friendly OSINT command-line tool. *Parmak izi* means *fingerprin
 [![Site health](https://github.com/cybergah/parmakizi/actions/workflows/site-health.yml/badge.svg)](https://github.com/cybergah/parmakizi/actions/workflows/site-health.yml)
 [![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)](https://github.com/cybergah/parmakizi/blob/main/pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](https://github.com/cybergah/parmakizi/blob/main/LICENSE)
+[![Telegram: Cybergah Lab](https://img.shields.io/badge/Telegram-Cybergah%20Lab-26A5E4?logo=telegram&logoColor=white)](https://t.me/cybergahlab)
 
 [Web version](https://parmakizi.cybergah.com) · [Supported sites](#supported-sites) · [Add a site](https://github.com/cybergah/parmakizi/blob/main/CONTRIBUTING.md)
 
